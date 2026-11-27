@@ -1,0 +1,34 @@
+{
+  "p01": {
+    "answer": "17",
+    "hint": "Query the orders table in qahwacart.db."
+  },
+  "p02": {
+    "answer": "Makroudh Box",
+    "hint": "Sort the products table by price."
+  },
+  "p03": {
+    "answer": "10",
+    "hint": "Filter deployments.log by service and result."
+  },
+  "p04": {
+    "answer": "6",
+    "hint": "Read the wiki. Make sure you use the current policy, not the archived one."
+  },
+  "p05": {
+    "answer": "mariem@qahwacart.example",
+    "hint": "Count failures in the log, find the owner on the services page, then the email on the team page."
+  },
+  "p06": {
+    "answer": "786.50",
+    "hint": "Read expense-rules first, remove exact duplicates, keep approved rows."
+  },
+  "p07": {
+    "answer": "10",
+    "hint": "Open the zip and parse each ticket."
+  },
+  "p08": {
+    "answer": "6.00",
+    "hint": "Get status, time and items from the database, apply version 3, then apply the maximum."
+  }
+}

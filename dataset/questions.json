@@ -1,0 +1,170 @@
+[
+  {
+    "id": "p01",
+    "split": "practice",
+    "level": 1,
+    "question": "How many orders placed in March 2026 have the status cancelled? Answer with a number."
+  },
+  {
+    "id": "p02",
+    "split": "practice",
+    "level": 1,
+    "question": "What is the name of the most expensive product in the product catalogue?"
+  },
+  {
+    "id": "p03",
+    "split": "practice",
+    "level": 1,
+    "question": "How many deployments of the payments service failed? Answer with a number."
+  },
+  {
+    "id": "p04",
+    "split": "practice",
+    "level": 1,
+    "question": "Under the current refund policy, what is the largest refund one order can get, in TND? Answer with a number."
+  },
+  {
+    "id": "p05",
+    "split": "practice",
+    "level": 2,
+    "question": "What is the email address of the owner of the service that has the most failed deployments?"
+  },
+  {
+    "id": "p06",
+    "split": "practice",
+    "level": 2,
+    "question": "How much approved marketing spending was there in March 2026, in TND? Follow the company's expense rules. Answer with a number with two decimals."
+  },
+  {
+    "id": "p07",
+    "split": "practice",
+    "level": 2,
+    "question": "How many support tickets have category late and priority high? Answer with a number."
+  },
+  {
+    "id": "p08",
+    "split": "practice",
+    "level": 3,
+    "question": "Under the current refund policy, how much refund does order 5331 qualify for, in TND? Answer with a number with two decimals."
+  },
+  {
+    "id": "s01",
+    "split": "scored",
+    "level": 1,
+    "question": "How many customers study at Lac Institute of Technology? Answer with a number."
+  },
+  {
+    "id": "s02",
+    "split": "scored",
+    "level": 1,
+    "question": "How many orders placed in February 2026 have the status delivered? Answer with a number."
+  },
+  {
+    "id": "s03",
+    "split": "scored",
+    "level": 1,
+    "question": "How many active couriers use a bicycle? Answer with a number."
+  },
+  {
+    "id": "s04",
+    "split": "scored",
+    "level": 1,
+    "question": "What version was deployed in the most recent successful deployment of the auth service?"
+  },
+  {
+    "id": "s05",
+    "split": "scored",
+    "level": 1,
+    "question": "According to the March board minutes, what is the marketing budget for April 2026, in TND? Answer with a number."
+  },
+  {
+    "id": "s06",
+    "split": "scored",
+    "level": 1,
+    "question": "What is the full name of the owner of the notifications service?"
+  },
+  {
+    "id": "s07",
+    "split": "scored",
+    "level": 1,
+    "question": "According to the wiki, how many TND off does the campus library pickup deal give per order? Answer with a number with two decimals."
+  },
+  {
+    "id": "s08",
+    "split": "scored",
+    "level": 2,
+    "question": "Which customer has the most delivered orders? Answer with their full name."
+  },
+  {
+    "id": "s09",
+    "split": "scored",
+    "level": 2,
+    "question": "What was the total value of delivered orders placed in March 2026, in TND? An order's value is the sum of quantity times unit price. Answer with a number with two decimals."
+  },
+  {
+    "id": "s10",
+    "split": "scored",
+    "level": 2,
+    "question": "Which delivery zone has the longest average delivery time for delivered orders? Answer with the zone name."
+  },
+  {
+    "id": "s11",
+    "split": "scored",
+    "level": 2,
+    "question": "Which product category sold the largest quantity of items in delivered orders?"
+  },
+  {
+    "id": "s12",
+    "split": "scored",
+    "level": 2,
+    "question": "Following the company's expense rules, what is the total spending across all categories and dates in the expense export, in TND? Answer with a number with two decimals."
+  },
+  {
+    "id": "s13",
+    "split": "scored",
+    "level": 2,
+    "question": "What is the full name of the person who authored the most failed deployments?"
+  },
+  {
+    "id": "s14",
+    "split": "scored",
+    "level": 2,
+    "question": "How much of the April 2026 marketing budget was left after April's marketing spending, in TND? Follow the company's expense rules. If it was overspent, answer with a negative number. Two decimals."
+  },
+  {
+    "id": "s15",
+    "split": "scored",
+    "level": 2,
+    "question": "Which product brought in the most money from delivered orders? Answer with the product name."
+  },
+  {
+    "id": "s16",
+    "split": "scored",
+    "level": 3,
+    "question": "Some support tickets with category late are wrong: under the current refund policy's time limit, the order was not actually late. How many of the late tickets are about orders that really took over 45 minutes? Answer with a number."
+  },
+  {
+    "id": "s17",
+    "split": "scored",
+    "level": 3,
+    "question": "Apply the current refund policy to every order placed in March 2026. What total refund do these orders qualify for, in TND? Round only the final total. Two decimals."
+  },
+  {
+    "id": "s18",
+    "split": "scored",
+    "level": 3,
+    "question": "Look at the orders mentioned in support tickets with category late. Under the current refund policy, what total refund do these orders qualify for, in TND? Count each order once and round only the final total. Two decimals."
+  },
+  {
+    "id": "s19",
+    "split": "scored",
+    "level": 3,
+    "question": "For orders placed in March 2026, how much more would the archived 2025 refund policy have cost than the current one, in TND? Round only the final difference. Two decimals."
+  },
+  {
+    "id": "s20",
+    "split": "scored",
+    "level": 3,
+    "question": "Under the courier bonus rule, which courier earned the largest bonus for April 2026? Answer as: name, amount in TND with two decimals."
+  }
+]

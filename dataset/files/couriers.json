@@ -1,0 +1,60 @@
+{
+  "couriers": [
+    {
+      "id": "C1",
+      "name": "Wassim",
+      "zone": "Z1",
+      "vehicle": "bicycle",
+      "active": true
+    },
+    {
+      "id": "C2",
+      "name": "Sarra",
+      "zone": "Z2",
+      "vehicle": "scooter",
+      "active": true
+    },
+    {
+      "id": "C3",
+      "name": "Salma",
+      "zone": "Z3",
+      "vehicle": "bicycle",
+      "active": true
+    },
+    {
+      "id": "C4",
+      "name": "Rania",
+      "zone": "Z4",
+      "vehicle": "on foot",
+      "active": false
+    },
+    {
+      "id": "C5",
+      "name": "Bilel",
+      "zone": "Z1",
+      "vehicle": "scooter",
+      "active": true
+    },
+    {
+      "id": "C6",
+      "name": "Amine",
+      "zone": "Z2",
+      "vehicle": "bicycle",
+      "active": true
+    },
+    {
+      "id": "C7",
+      "name": "Mehdi",
+      "zone": "Z3",
+      "vehicle": "scooter",
+      "active": true
+    },
+    {
+      "id": "C8",
+      "name": "Farah",
+      "zone": "Z4",
+      "vehicle": "bicycle",
+      "active": false
+    }
+  ]
+}
